@@ -4,7 +4,7 @@
 
 培养从事具身智能机器的装配调试、数据采集与训练、感知系统调试、运行维护、现场部署与技术服务等工作的高技能人才。
 
-**[备用宣传页](https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site)　｜　[院校合作申请](https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site/apply)**
+**[浏览教材宣传网站](https://xiewei7492-lab.github.io/embodied-intelligence-book/)　｜　[院校合作申请](https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site/apply)**
 
 [![《具身智能技术概论》宣传书影与教材介绍](overview.jpg)](intro.mp4)
 
