@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>具身智能教学体系建设 · 技工院校专业共建</title>
+<meta name="description" content="面向技工院校，把五类岗位任务转化为教材、实训与评价。了解共建方式，使用七个维度的专业建设自查清单。">
+<meta name="theme-color" content="#0a2542"><link rel="canonical" href="https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/">
+<meta property="og:title" content="具身智能教学体系建设 · 技工院校专业共建"><meta property="og:type" content="website">
+<meta property="og:description" content="从岗位任务到课堂实训，查看教材与设备建设规划，按七个维度自查专业建设准备情况。">
+<meta property="og:url" content="https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/"><meta property="og:image" content="https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/robot.png">
+<style>
+*{box-sizing:border-box}
+:root{--navy:#092642;--sea:#006f6b;--dim:#425e71;--line:#d4e3e8;--mint:#83efe0;--ice:#f1f7f9;scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{font:1rem/1.8 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--navy);margin:0}
+[hidden]{display:none!important}h1,h2,h3,h4,p,figure,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+img{max-width:100%;height:auto;display:block}
+a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{background:none;border:none;padding:0}
+:focus-visible{outline:3px solid #eb950e;outline-offset:4px}a:hover,button:hover{color:var(--sea)}button,a{touch-action:manipulation}
+.wrap{width:min(89%,75rem);margin:auto}
+.bar,.brand,nav,.actions,.btn,.intro,.metrics a,.controls,.progress,footer .wrap,.hot{display:flex;align-items:center}
+.bar,footer .wrap,.intro,.progress{justify-content:space-between}
+.bar{min-height:4.8rem;gap:1rem}
+.brand{font-weight:750;gap:.68rem;font-size:1.17rem;letter-spacing:.03em}
+nav{margin-left:auto;gap:clamp(1rem,2.5vw,2.7rem);margin-right:1.25rem}
+.menu{display:none}.btn{background:var(--sea);color:white;line-height:1.6;gap:.58rem;padding:.85rem 1.45rem;border-radius:.48rem;font-weight:650;justify-content:center;border:1px solid transparent;width:fit-content}
+.btn:hover{background:var(--navy);color:white}.small{padding:.54rem 1.18rem;font-size:.95rem}
+.outline{background:#ffffffab;border-color:#9fb9c0;color:var(--navy)}.outline:hover{background:white;color:var(--sea);border-color:var(--sea)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(108deg,#f7fafc 13%,#f0f8fa 50%,#d5f3ee)}
+.hero:before{position:absolute;content:"";inset:0;z-index:-2;background-image:linear-gradient(#22677612 1px,transparent 1px),linear-gradient(90deg,#22677612 1px,transparent 1px);background-size:2.8rem 2.8rem;mask-image:linear-gradient(95deg,transparent 28%,#000 90%)}
+.stage{display:grid;grid-template-columns:47% 53%;align-items:center;min-height:34rem}
+.pitch{padding:3.4rem 0;position:relative;z-index:2}
+.tag,.eyebrow,.cap{color:var(--sea);font-size:.95rem;font-weight:700;letter-spacing:.11em}
+h1{font-size:clamp(3.1rem,5.95vw,5rem);line-height:1.18;letter-spacing:.018em;margin:1.1rem 0 1.5rem}
+h1 span{color:var(--sea)}
+p{color:var(--dim);text-wrap:pretty}
+.pitch p{max-width:25em;font-size:clamp(1.08rem,1.5vw,1.24rem);color:#2b485e}
+.actions{gap:.9rem;flex-wrap:wrap;margin-top:2rem}
+.machine{position:relative;padding-bottom:1.55rem}
+.machine:before{position:absolute;content:"";inset:11% 8% 13%;background:radial-gradient(ellipse,#fff 10%,#fff8 51%,transparent 72%);z-index:-1}
+.photo{position:relative;width:93%;margin:auto}
+.photo img{mix-blend-mode:multiply}
+.machine figcaption{position:absolute;font-size:.875rem;bottom:1.45rem;color:#416172;text-align:center;left:0;right:0}
+.hot{position:absolute;gap:.46rem;padding:.35rem .88rem .35rem .6rem;background:#fffffff5;box-shadow:0 .35rem 1.1rem #13334b1a;border:1px solid #a1c6c9;font-weight:650;font-size:.92rem;border-radius:2rem}
+.hot i{width:.62rem;height:.62rem;background:#008d81;border-radius:50%;box-shadow:0 0 0 4px #d4f5ee;margin:.26rem}
+.hot:hover{border-color:var(--sea);background:#fff}
+.vision{top:10%;left:65%}.arm{top:24%;left:0}.base{bottom:15%;right:-1%}
+.numbers,.night,footer{background:var(--navy);color:white}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:2rem 0}
+.metrics a{gap:.95rem;justify-content:center;border-right:1px solid #37536b;color:#ebf7fb}
+.metrics a:last-child{border:none}.metrics a:hover{color:var(--mint)}
+.metrics b{font:600 2.65rem/1.2 system-ui;color:var(--mint)}
+.section{padding-block:clamp(3.8rem,6.7vw,6rem)}
+.soft{background:var(--ice)}
+h2{font-size:clamp(1.85rem,3.05vw,2.7rem);line-height:1.36;margin:.6rem 0 1.2rem;letter-spacing:.01em;text-wrap:balance}
+h3{font-size:1.34rem;line-height:1.5;margin-bottom:.65rem}h4{margin-top:1.5rem;font-size:1.06rem}
+.intro{gap:.6rem 1.5rem;flex-wrap:wrap}
+.ref,.textlink{font-weight:600;color:var(--sea);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.32rem;text-decoration-color:#6daea8}
+.ref{white-space:nowrap;font-size:.96rem}.ref:hover,.textlink:hover{text-decoration-thickness:2px}
+.sub{font-size:1.1rem;max-width:48em}
+.career{margin:2.1rem 0 1.4rem;display:grid;grid-template-columns:30% 1fr;background:var(--ice);border-radius:.8rem;overflow:hidden}
+.tabs{display:flex;flex-direction:column;background:#e4f0f2}
+.tabs button{padding:1rem 1.6rem;text-align:left;font-weight:650;border-bottom:1px solid white;font-size:1.12rem;flex:1}
+.tabs button:last-child{border:none}.tabs button:focus-visible{outline-offset:-4px}.tabs button[aria-pressed=true]{background:#00726f;color:white}
+.taskpane{padding:2.2rem 3rem;align-self:center}.cap{font-size:.9rem}
+.taskpane h3{margin:.48rem 0 .7rem;font-size:1.64rem}
+dl{margin-top:1.2rem;padding-top:.95rem;border-top:1px solid var(--line);display:grid;grid-template-columns:8rem 1fr;gap:.5rem}
+dt{color:var(--sea);font-weight:650}
+.tip b{color:var(--navy)}
+.books{display:grid;grid-template-columns:34% 1fr;gap:6%;align-items:center;margin-top:2rem}
+.books figure{justify-self:center;width:min(100%,17rem)}
+.books img{box-shadow:0 1rem 2rem #13354b23, -.35rem .25rem #ecdfd6;border-radius:.2rem}
+.books figcaption{text-align:center;margin-top:1.25rem;color:var(--dim);font-size:.92rem}
+.status{display:inline-block;background:#d5eeea;color:#006663;font-weight:650;padding:.2rem .75rem;border-radius:.3rem;font-size:.9rem}
+.books h3{margin:.6rem 0 .45rem;font-size:1.6rem}.textlink{display:inline-block;margin-top:.75rem}
+.titles{display:grid;grid-template-columns:1fr 1fr;column-gap:1.45rem;margin-top:.6rem}
+.titles li{padding:.55rem 0;border-top:1px solid #cedfe4}
+.fine,.note{font-size:.94rem;margin-top:1rem}
+.photos,.steps,.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2.2rem}
+.photos img{aspect-ratio:1.48/1;object-fit:contain;width:100%;background:#e8eff1;border-radius:.62rem}
+.photos figcaption{font-size:.95rem;text-align:center;color:var(--dim);margin-top:.55rem}
+.steps div{padding-top:1rem;border-top:2px solid #6fb1ad}
+.night{background:linear-gradient(125deg,#0a203d 20%,#103b53 87%,#104f59)}
+.night .eyebrow,.night .ref,.rail b{color:var(--mint)}
+.roles{margin-top:1.5rem}.roles div{padding:0 1.65rem 0 0;border-right:1px solid #456173}
+.roles div:last-child{border:none;padding:0}
+.night p,.rail li{color:#cce0ec}.roles strong{display:block;margin-top:.9rem;font-weight:600;color:#fff}
+.timehead{margin-top:3.5rem}.timehead span{margin-left:.5rem;font-size:1rem;font-weight:500;color:var(--mint)}
+.rail{display:grid;grid-template-columns:repeat(4,1fr);margin:2rem 0 1.4rem}
+.rail li{position:relative;border-top:1px solid #69a0ad;padding:1.4rem 1.4rem 0 0}
+.rail li:before{content:"";display:block;width:.83rem;height:.83rem;border-radius:50%;background:#7bead9;position:absolute;top:-.45rem}
+.rail strong{display:block;color:white;font-size:1.14rem;margin:.2rem 0}
+.sustain{display:grid;grid-template-columns:39% 1fr;gap:8%}
+.follow article{border-top:1px solid var(--line);padding:1.45rem 0}
+.follow article:first-child{padding-top:0;border:none}.follow article:last-child{padding-bottom:0}
+.follow .ref{display:inline-block;margin-top:.5rem}
+.progress{gap:1rem;flex-wrap:wrap;margin:2rem 0 1.25rem}.controls{gap:1.25rem}.controls .btn{padding:.6rem 1.1rem}
+.meter{display:flex;align-items:center;gap:1rem}.meter strong{white-space:nowrap}
+progress{height:.65rem;width:min(12rem,32vw);background:#cee0e4;accent-color:var(--sea);border:none;border-radius:1rem;overflow:hidden}
+progress::-webkit-progress-bar{background:#cee0e4}progress::-webkit-progress-value{background:var(--sea)}
+.group{border-top:1px solid #bfd5dc;background:white}
+.group:last-child{border-bottom:1px solid #bfd5dc}
+summary{display:grid;grid-template-columns:10rem 1fr 5rem 1.4rem;gap:1rem;align-items:center;cursor:pointer;padding:1.15rem 1.55rem;list-style:none}
+summary::-webkit-details-marker{display:none}summary strong{font-size:1.15rem}summary span{color:var(--dim)}summary small{font-size:.94rem;text-align:center}
+summary:after{content:'+';color:var(--sea);font:1.55rem/1 system-ui}
+details[open] summary{background:#dcefed}details[open] summary:after{content:'−'}
+.row{display:grid;grid-template-columns:1.4rem 8rem 1fr;gap:.95rem;align-items:start;cursor:pointer;padding:1.2rem 1.55rem;border-top:1px solid #e2edef}
+.row:hover{background:#f7fbfb}.row input{width:1.25rem;height:1.25rem;accent-color:var(--sea);margin:.3rem 0 0;cursor:pointer}
+.row em{display:block;font-size:.93rem;color:var(--dim);font-style:normal;margin-top:.35rem}
+.row:has(input:checked) b{color:var(--sea)}
+.risk{border-left:4px solid #cb8726;padding-left:1.3rem;margin-top:2rem}
+#connect{text-align:center;background:linear-gradient(120deg,#e4f6f2,#eef7fa)}
+#connect p{max-width:45rem;margin-inline:auto}#connect .actions{justify-content:center}
+footer .wrap{gap:1rem;flex-wrap:wrap;padding:1.75rem 0;font-size:.94rem;color:#d1e4ef}footer a:hover{color:var(--mint)}
+
+@media(max-width:1020px){
+.stage{min-height:30rem}.pitch{padding-block:2.6rem}.pitch .actions{gap:.55rem}.pitch .btn{padding:.8rem 1rem}.photo{width:100%}
+h1{font-size:5.9vw}.pitch p{font-size:1.06rem}.hot{font-size:.875rem}.machine figcaption{bottom:.45rem}
+nav{margin-right:0;gap:.95rem}nav a{font-size:.93rem}.bar{gap:.5rem}.brand{font-size:1.05rem}
+.tabs button{padding:1rem;font-size:1rem}.taskpane{padding:1.8rem}.titles{grid-template-columns:1fr}
+.roles,.steps,.photos{gap:1.3rem}.books{grid-template-columns:32% 1fr}.metrics a{gap:.7rem}
+}
+@media(max-width:850px){
+.bar{min-height:4.3rem;position:relative}.bar .small{margin-left:auto}
+.menu{display:flex;align-items:center;justify-content:center;min-width:2.4rem;min-height:2.75rem}
+nav{display:none;position:absolute;top:100%;width:100%;z-index:6;box-shadow:0 1rem 1.6rem #17304520;background:white;border-radius:0 0 .7rem .7rem;padding:.5rem 1.1rem 1rem}
+nav.show{display:grid;grid-template-columns:1fr 1fr;text-align:center;gap:.3rem}nav a{padding:.55rem}
+.intro{display:block;margin-bottom:.9rem}.intro h2{margin-bottom:.5rem}
+.stage{grid-template-columns:1fr 1fr}
+.pitch .btn{font-size:.96rem;padding:.7rem .8rem}
+.pitch p{font-size:1rem}.pitch .actions{margin-top:1.3rem}.pitch .btn svg{display:none}
+.metrics{padding:1.5rem 0}.metrics a{font-size:.95rem}.metrics b{font-size:2.05rem}
+.sustain{display:block}.follow{margin-top:2rem}
+.rail{grid-template-columns:1fr 1fr;gap:2rem 0}.tabs button{padding:1rem .85rem}
+}
+@media(max-width:700px){
+.wrap{width:90%}.stage,.books,.career{display:block}
+.brand{font-size:1rem;gap:.35rem;letter-spacing:0}.brand svg{width:1.85rem}.bar .small{font-size:.9rem;padding:.45rem .8rem}
+.pitch{padding:2.4rem 0 0}.tag,.eyebrow{font-size:.9rem}
+h1{font-size:clamp(2.4rem,11.6vw,3.85rem);margin:.75rem 0 1rem}
+.pitch p{font-size:1.04rem}.pitch .btn{padding:.72rem 1.1rem}.actions{gap:.65rem}
+.photo{max-width:25rem;margin:auto}.machine{padding-bottom:1.5rem}.machine figcaption{bottom:1.05rem}
+.hot{font-size:.875rem;padding:.3rem .6rem .3rem .42rem;gap:.3rem}.arm{top:20%}.base{right:0}
+.metrics{grid-template-columns:1fr 1fr;gap:1.4rem 0}.metrics a:nth-child(2){border:none}
+.section{padding-block:3.2rem}h2{font-size:1.75rem}.sub{font-size:1rem}
+.tabs{display:flex;flex-direction:row;flex-wrap:wrap;gap:.5rem;background:white;padding-bottom:1rem}
+.tabs button{border:none;flex:none;padding:.5rem .76rem;border-radius:.42rem;background:#e7f2f4;font-size:.94rem}
+.career{border-radius:0;margin:1.4rem 0 1rem}.taskpane{padding:1.25rem}
+.taskpane h3{font-size:1.32rem}dl{grid-template-columns:1fr;gap:.2rem}dd{margin-bottom:.4rem}
+.books figure{width:11.5rem;max-width:75%;margin:0 auto 1.8rem}
+.photos{gap:.6rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.photos img{aspect-ratio:.85}.photos figcaption{font-size:.875rem;margin-top:.4rem}
+.steps,.roles{display:block;margin-top:1.5rem}
+.steps div,.roles div{margin-top:1.3rem}.roles div{border:none;border-bottom:1px solid #4a6678;padding:0 0 1.4rem}
+.rail{grid-template-columns:1fr;margin:1.55rem 0;gap:0}.timehead{margin-top:2rem;font-size:1.16rem}
+.rail li{border:0;border-left:1px solid #69a0ad;padding:0 0 1.3rem 1.4rem;margin-left:.45rem}
+.rail li:before{top:.5rem;left:-.45rem}.rail li:last-child{padding-bottom:0}
+summary{grid-template-columns:1fr 3.5rem 1.1rem;gap:.2rem .4rem;padding:1rem}
+summary strong{font-size:1.1rem}summary span{grid-column:1/-1;grid-row:2;font-size:.92rem}
+.row{grid-template-columns:1.5rem 1fr;padding:1rem;gap:.2rem .65rem}.row span{grid-column:2}
+.progress{display:block}.controls{margin-top:1.2rem;justify-content:space-between}
+#connect .btn{padding:.7rem .92rem}.btn{font-size:.96rem}
+footer .wrap{font-size:.88rem}
+}
+@media(max-width:365px){.brand svg{display:none}.bar .small{padding:.43rem .55rem}.pitch .btn{padding:.72rem .8rem}.brand{font-size:.95rem}.metrics a{font-size:.9rem}.hot{padding:.22rem .48rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+
+.calc{margin-top:2.45rem;padding:1.6rem 2rem;border-radius:.8rem;background:#eaf5f4}
+.calc h3,.calc h4{margin:0}.calc .fine{margin-top:.55rem}.calcgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem;margin:1.6rem 0}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:.7rem 0}
+.inputs label,.pair span{font-size:.92rem;color:var(--dim)}
+.inputs input{width:100%;display:block;font:inherit;font-size:1.12rem;color:var(--navy);padding:.45rem .65rem;margin-top:.3rem;background:white;border:1px solid #94b7bb;border-radius:.38rem}
+output{display:block;color:#00615c;font-weight:700}output.warn{color:#8f4500}
+@media(max-width:940px){.calcgrid{gap:1rem}.calc{padding:1.3rem}.inputs{gap:.45rem}.calc h4{font-size:1rem}}
+@media(max-width:840px){.calcgrid{grid-template-columns:1fr}.pair{padding-top:1rem;border-top:1px solid #b9d4d8}.calc .intro{display:flex;align-items:center}.calc h3{font-size:1.18rem}}
+.joblink{color:#006f6b;text-decoration:underline;text-underline-offset:.22rem}
+.row.located{background:#e2f6f2;box-shadow:inset 4px 0 #008578}
+.metrics a{gap:.65rem} .metric-label{font-size:.92rem}
+@media(max-width:395px){.metrics a{gap:.4rem;font-size:.9rem}.metrics b{font-size:1.75rem}.pitch .btn{padding:.68rem .78rem}.hot{font-size:.875rem}.brand{white-space:nowrap}}
+</style></head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><path fill="#007a75" d="M21 1 40 11 21 21 2 11Z"/><path fill="#0b2943" d="M2 15 19 24v17L2 32Z"/><path fill="#00aca2" d="M23 24 40 15v17L23 41Z"/><circle cx="21" cy="11" r="4" fill="white"/></svg>具身智能教学体系</a>
+<nav id="nav" aria-label="网站导航"><a href="#jobs">岗位培养</a><a href="#courses">教材与实训</a><a href="#partners">共建路径</a><a href="#review">建设自查</a></nav>
+<a class="btn small" href="#connect">参与共建</a><button class="menu" aria-label="展开导航" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div></header>
+<main>
+<section class="hero"><div class="wrap stage">
+<div class="pitch"><div class="tag">技工院校 · 专业共建计划</div>
+<h1>具身智能<br><span>教学体系建设</span></h1>
+<p>高校、技工院校与企业共同建设具身智能机器人微专业。从装配调试到现场交付，把岗位要求写进课程，让学生在实训中独立操作、记录结果、排查问题。</p>
+<div class="actions"><a class="btn" href="#jobs">查看岗位培养路径</a><a class="btn outline" href="#review"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m6 8 1.5 1.5 3-3M13 8h5M6 15l1.5 1.5 3-3M13 15h5"/></svg>院校建设自查</a></div>
+</div>
+<figure class="machine">
+<div class="photo"><img src="robot.png" alt="带有双机械臂、视觉组件与移动底盘的轮式机器人示意图" width="1254" height="1254" fetchpriority="high">
+<a href="#jobs" data-pick="2" class="hot vision" aria-label="查看感知系统调试"><i></i>视觉感知</a>
+<a href="#jobs" data-pick="0" class="hot arm" aria-label="查看装配调试"><i></i>机械臂</a>
+<a href="#jobs" data-pick="3" class="hot base" aria-label="查看运行维护"><i></i>移动底盘</a></div>
+<figcaption>轮式双臂机器人示意图 · 点击部件名称查看岗位</figcaption>
+</figure></div></section>
+<div class="numbers"><div class="wrap metrics"><a href="#jobs"><b>5</b>类岗位方向</a><a href="#courses"><b>6</b>本教材规划</a><a href="#lab"><b>3</b>类实训平台</a><a href="#review"><b>7</b>个建设维度</a></div></div>
+<section class="wrap section" id="jobs"><div class="eyebrow">岗位培养</div>
+<div class="intro"><h2>从岗位要求出发，设计实训任务</h2><a class="ref" href="#check-0">核对专业设置材料</a></div>
+<p class="sub">培养从事具身智能机器的装配调试、数据采集与训练、感知系统调试、运行维护、现场部署与技术服务等工作的高技能人才。</p>
+<div class="career"><div class="tabs" role="group" aria-label="选择岗位方向"><button type="button" aria-pressed="true" data-tab="0" aria-controls="job0">装配调试</button><button type="button" aria-pressed="false" data-tab="1" aria-controls="job1">数据采集与训练</button><button type="button" aria-pressed="false" data-tab="2" aria-controls="job2">感知系统调试</button><button type="button" aria-pressed="false" data-tab="3" aria-controls="job3">运行维护</button><button type="button" aria-pressed="false" data-tab="4" aria-controls="job4">现场部署与技术服务</button></div><div class="taskpane"><div class="cap">课堂任务示例</div><div aria-live="polite"><article class="job" id="job0" ><h3>让底盘按指令平稳起停</h3><p>核对装配与接线记录，在教师指导下完成调试，再用复测结果判断问题是否解决。</p><dl><dt>相关学习方向</dt><dd>机器人装配与运维</dd><dt>学生提交</dt><dd>装配检查表、调试记录和复测结论</dd><dt>教学观察</dt><dd>能否说清复测前后发生了什么变化？</dd><dt>建设自查</dt><dd><a class="joblink" href="#check-2" data-go="实训教学">核对“实训教学”所需材料</a></dd></dl></article><article class="job" id="job1" hidden><h3>让训练结果经得起复查</h3><p>说明采集条件与标注规则，区分训练样本和验证样本，比较模型在未参与训练的数据上的表现。</p><dl><dt>相关学习方向</dt><dd>编程、大模型微调与应用</dd><dt>学生提交</dt><dd>数据说明、标注抽查记录和验证报告</dd><dt>教学观察</dt><dd>能否解释验证样本为何要与训练样本分开？</dd><dt>建设自查</dt><dd><a class="joblink" href="#check-1" data-go="课程设置">核对“课程设置”所需材料</a></dd></dl></article><article class="job" id="job2" hidden><h3>判断传感器读数能否使用</h3><p>核对接线与采样条件，比较传感器读数和参考值，找出异常出现的条件。</p><dl><dt>相关学习方向</dt><dd>感知系统接线调试</dd><dt>学生提交</dt><dd>接线核对单、采样记录和偏差分析</dd><dt>教学观察</dt><dd>能否说明读数值得采信的条件？</dd><dt>建设自查</dt><dd><a class="joblink" href="#check-2" data-go="手段方法">核对“手段方法”所需材料</a></dd></dl></article><article class="job" id="job3" hidden><h3>根据记录找出故障原因</h3><p>对比正常和异常状态，列出可能原因，说明排查依据并记录维修后的复测结果。</p><dl><dt>相关学习方向</dt><dd>机器人装配与运维、机器人运控与应用</dd><dt>学生提交</dt><dd>点检表、故障工单和复测记录</dd><dt>教学观察</dt><dd>能否用记录支持故障判断？</dd><dt>建设自查</dt><dd><a class="joblink" href="#check-5" data-go="技能水平">核对“技能水平”所需材料</a></dd></dl></article><article class="job" id="job4" hidden><h3>让交付结果便于用户验收</h3><p>梳理现场条件与使用需求，制定验收项目，向使用人员说明适用范围和需要反馈的异常。</p><dl><dt>相关学习方向</dt><dd>机器人运控与应用、编程</dd><dt>学生提交</dt><dd>现场勘查表、验收记录和交付说明</dd><dt>教学观察</dt><dd>能否把技术要求转成可核对的验收项目？</dd><dt>建设自查</dt><dd><a class="joblink" href="#check-6" data-go="技术服务">核对“技术服务”所需材料</a></dd></dl></article></div></div></div>
+<p class="tip"><b>微专业如何落到课表</b>　教研组与企业先选定岗位任务，再由专业建设指导委员会论证课程组合、学时和评价方式。试教后汇总学习成果、学分认定与结业情况，记录哪些课程可供相关专业选用。</p>
+</section>
+<section id="courses" class="soft"><div class="wrap section">
+<div class="eyebrow">课程建设</div><div class="intro"><h2>从一本通识教材延伸到专业课</h2><a class="ref" href="#check-1">核对课程建设材料</a></div>
+<div class="books">
+<figure><img loading="lazy" src="cover.png" width="1024" height="1536" alt="具身智能技术概论样书封面"><figcaption>《具身智能技术概论》样书</figcaption></figure>
+<div><span class="status">已有样书</span><h3>具身智能技术概论</h3><p>从读图、解释原理和动手验证入门。试教时，教师记录学生在哪一步需要提示，教研组据此修改任务。把如实记录数据、遵守安全规范纳入课程思政与评价。</p>
+<a href="https://xiewei7492-lab.github.io/embodied-intelligence-book/" class="textlink">浏览教材介绍与 70 秒短片</a>
+<h4>后续专业教材规划</h4><ul class="titles"><li>具身智能感知系统接线调试</li><li>具身智能机器人装配与运维</li><li>具身智能编程</li><li>具身智能机器人运控与应用</li><li>具身智能的大模型微调与应用</li></ul>
+<p class="fine">上述五本处于规划或编写阶段。院校可先核对课程标准、教材审查流程和配套资源，再确定试用范围。</p>
+</div></div>
+</div></section>
+<section id="lab" class="wrap section"><div class="eyebrow">实训教学</div>
+<div class="intro"><h2>哪些设备能支撑一堂实训课？</h2><a class="ref" href="#check-2">核对教学实施材料</a></div>
+<p class="sub">拟围绕平衡车、带机械臂的轮式机器人和人形机器人建设实训平台。以下为已有底盘实物，展示不同结构，供院校讨论工位与教学任务。</p>
+<div class="photos"><figure><img src="base.jpg" alt="圆形底盘实物" loading="lazy"><figcaption>圆形底盘</figcaption></figure><figure><img src="balance.png" alt="两个大轮和一个辅助轮的底盘" loading="lazy"><figcaption>带辅助轮的底盘</figcaption></figure><figure><img src="four.png" alt="四轮底盘与上方支架" loading="lazy"><figcaption>四轮底盘</figcaption></figure></div>
+<div class="steps">
+<div><h3>课前核对工位</h3><p>按班级人数和可用工位安排轮换，检查设备完好情况与安全培训记录，明确教师监护范围。</p></div>
+<div><h3>课中观察操作</h3><p>以轮式机器人取杯为例，学生先说明移动、识别与抓取的先后关系，再按分工记录实际结果。</p></div>
+<div><h3>课后复查结果</h3><p>请每位学生说出预期与实际的差异。教师区分设备异常与理解偏差，分别安排检修或补练。</p></div>
+</div><div class="calc">
+<div class="intro"><h3>实训条件测算</h3><button id="example" type="button" class="ref">恢复示例</button></div>
+<p class="fine">下方数值是教学示例。可替换为本校同一统计范围的数据，结果随输入更新。参考值取自所用评分表的实训教学观测点。</p>
+<div class="calcgrid"><div class="pair"><h4>生均工位数</h4><div class="inputs"><label>班级人数<input type="number" inputmode="numeric" required min="1" max="99999" step="1" value="40"></label><label>工位数<input type="number" inputmode="numeric" min="0" max="99999" required step="1" value="32"></label></div><output aria-live="polite"></output><span>参考目标　每生至少 1 个工位</span></div><div class="pair"><h4>设备完好率</h4><div class="inputs"><label>实有台数<input type="number" inputmode="numeric" required min="1" max="99999" step="1" value="40"></label><label>完好台数<input type="number" inputmode="numeric" min="0" max="99999" required step="1" value="36"></label></div><output aria-live="polite"></output><span>参考目标　90%</span></div><div class="pair"><h4>专业课一体化教学占比</h4><div class="inputs"><label>专业课总学时<input type="number" inputmode="numeric" required min="1" max="99999" step="1" value="200"></label><label>一体化学时<input type="number" inputmode="numeric" min="0" max="99999" required step="1" value="160"></label></div><output aria-live="polite"></output><span>参考目标　80%</span></div></div><p class="fine">工位数按实际数量填写，分组轮换不增加工位。设备完好率按台数计算，一体化教学占比按学时计算。测算只在本页进行，不保存输入。</p></div></section>
+<section id="partners" class="night"><div class="wrap section"><div class="eyebrow">校企合作</div><div class="intro"><h2>一轮试教，三方各做什么？</h2><a class="ref" href="#check-3">核对校企合作材料</a></div>
+<div class="roles"><div><h3>高校</h3><p>牵头编写教材、研发样机，针对试教中的共性难点修改图示、任务和技术说明。</p><strong>形成教材修订稿与研发方案</strong></div>
+<div><h3>技工院校</h3><p>主持实训室建设，参与设备研发。安排教师试教，记录课堂用时、学生表现和工位使用情况。</p><strong>形成试用报告与工位配置方案</strong></div>
+<div><h3>企业</h3><p>参与设备开发与生产，核对现场任务、技术要求和维护条件，协助教师了解岗位变化。</p><strong>形成设备改进清单与岗位反馈</strong></div></div>
+<h3 class="timehead">教材共建建议周期 <span>约 6 个月</span></h3>
+<ol class="rail"><li><b>第 1 月</b><strong>筹备与组建</strong>确定试点、编委会和各方分工。</li><li><b>第 2 至 4 月</b><strong>试教与修订</strong>各校提交报告，逐项修改并复核。</li><li><b>第 5 月</b><strong>申报与终审</strong>汇总定稿建议和选题申报材料。</li><li><b>第 6 月</b><strong>出版准备</strong>配合审校、装帧和样书核验。</li></ol>
+<p class="fine">周期仅用于教材共建排期。出版时间取决于选题、审校与出版流程，专业建设和毕业生跟踪需持续开展。</p></div></section>
+<section class="wrap section sustain"><div><div class="eyebrow">持续建设</div><h2>试教以后，怎样看见变化？</h2>
+<p>合作可进一步延伸到实验室或研究中心建设、科研与教研课题、技术及技能标准研制、技能评价与竞赛。各项申报和认定以实际条件与审批结果为准。</p></div>
+<div class="follow"><article><h3>教师能否把企业实践带回课堂？</h3><p>组织一体化教师与企业工程师联合备课，保留实践前后的教案，记录哪些新工艺、新规范进入课堂。</p><a class="ref" href="#check-4">核对队伍建设材料</a></article>
+<article><h3>学生能否把课堂能力带到岗位？</h3><p>结合实习巡访、技能评价、毕业去向、专业对口情况和用人单位反馈，确定下一轮课程改进重点。</p><a class="ref" href="#check-5">核对学生发展材料</a></article>
+<article><h3>成熟课程能否服务更多人？</h3><p>将合适的实训模块改编为企业短训，跟踪参训情况和考核结果。与企业共同解决技术问题，保留项目验收记录。</p><a class="ref" href="#check-6">核对社会服务材料</a></article></div></section>
+<section id="review" class="soft"><div class="wrap section">
+<div class="eyebrow">院校建设自查</div><h2>按七个维度核对建设材料</h2>
+<p class="sub">参照《广东省技工院校高水平专业建设评分表》的 24 项常规二级指标整理。勾选已经核对过的项目，导出清单留给教研组分工。勾选数量仅表示核对进度，不代表评审得分。</p>
+<div class="progress"><div class="meter"><strong id="count" aria-live="polite">已核对 0 / 24 项</strong><progress value="0" max="24" aria-label="材料核对进度"></progress></div>
+<div class="controls"><button id="all">全部展开</button><button class="btn" id="export">导出自查清单</button></div></div>
+<div id="checks"><details class="group" id="check-0" open><summary><strong>专业设置</strong><span>明确岗位与培养目标</span><small>0 / 3</small></summary><label class="row"><input type="checkbox" data-name="专业定位"><b>专业定位</b><span>核对已有专业认定材料，组织专业建设指导委员会讨论本地岗位需求，记录采纳了哪些建议。<em>可备材料　专业认定文件、委员会章程与活动纪要</em></span></label><label class="row"><input type="checkbox" data-name="专业调整"><b>专业调整</b><span>对照近三年的行业变化和专业诊断，说明新增、调整或停开的内容，记录微专业对相关专业的带动作用。<em>可备材料　专业调整制度、诊断报告、微专业建设记录</em></span></label><label class="row"><input type="checkbox" data-name="培养方案"><b>培养方案</b><span>把岗位能力对应到课程、学时、实训条件和考核任务，核对培养方案修订周期与实际教学计划。<em>可备材料　培养方案、修订说明、课程学时分配表</em></span></label></details><details class="group" id="check-1" ><summary><strong>课程建设</strong><span>把工作要求写进课程</span><small>0 / 3</small></summary><label class="row"><input type="checkbox" data-name="课程设置"><b>课程设置</b><span>核对公共基础课程安排，标出新技术、新规范进入专业课的具体位置，检查课堂实施情况。<em>可备材料　教学计划、课程标准修订对照表、教学日志</em></span></label><label class="row"><input type="checkbox" data-name="课程思政"><b>课程思政</b><span>把如实记录数据、保护隐私、遵守操作规范写入任务要求，并记录学生在实训中的表现。<em>可备材料　试点教案、评价记录、典型案例及认定材料</em></span></label><label class="row"><input type="checkbox" data-name="课程资源"><b>课程资源</b><span>区分已有样书和拟编教材，按课程核对课件、微课和虚拟仿真资源的使用与更新。<em>可备材料　资源目录、使用数据、版本更新记录</em></span></label></details><details class="group" id="check-2" ><summary><strong>教学实施</strong><span>保证每位学生有机会独立操作</span><small>0 / 5</small></summary><label class="row"><input type="checkbox" data-name="教学制度"><b>教学制度</b><span>在开课前确认实训室准入、安全责任、教学管理流程与数字化教务系统的使用情况。<em>可备材料　教学与安全制度、教务系统运行记录</em></span></label><label class="row"><input type="checkbox" data-name="手段方法"><b>手段方法</b><span>比较实物演示、仿真练习和人工智能辅助教学的适用环节，记录公开课中学生的实际表现。<em>可备材料　设备清单、公开课记录、教师培训与教学案例</em></span></label><label class="row"><input type="checkbox" data-name="教材管理"><b>教材管理</b><span>逐门核对课程采用的教材、审核程序和征订记录，检查规定使用的国家统编教材是否落实。<em>可备材料　教材工作委员会文件、审核记录、课程教材对应表</em></span></label><label class="row"><input type="checkbox" data-name="实训教学"><b>实训教学</b><span>按实际班级人数核算生均工位，核验设备完好情况、安全培训和工学一体化教学安排。<em>可备材料　工位统计表、设备维保台账、安全培训记录、一体化教案</em></span></label><label class="row"><input type="checkbox" data-name="质量监控"><b>质量监控</b><span>汇总听课、督导和学生评教发现的问题，明确责任人、改进期限和复查结果。<em>可备材料　督导计划、评教汇总、整改前后对照记录</em></span></label></details><details class="group" id="check-3" ><summary><strong>校企合作</strong><span>核对合作是否落到教学现场</span><small>0 / 3</small></summary><label class="row"><input type="checkbox" data-name="组织架构"><b>组织架构</b><span>明确校企合作管理机构与指导委员会的职责，记录会议决定和任务落实情况。<em>可备材料　机构文件、管理制度、委员会活动记录</em></span></label><label class="row"><input type="checkbox" data-name="合作数量"><b>合作数量</b><span>逐家核对企业参与的实际工作，区分意向接洽与已经开展的合作。<em>可备材料　合作企业清单、协议、共同开发或授课记录</em></span></label><label class="row"><input type="checkbox" data-name="合作质量"><b>合作质量</b><span>核验共建平台和订单班的运行情况，跟踪学生到合作企业就业的实际去向。<em>可备材料　平台建设材料、订单班教学记录、就业统计</em></span></label></details><details class="group" id="check-4" ><summary><strong>队伍建设</strong><span>让教师能讲、能做、能评价</span><small>0 / 3</small></summary><label class="row"><input type="checkbox" data-name="师德师风"><b>师德师风</b><span>检查师德年度评议、考核、问题报告和应急处置机制的落实情况。<em>可备材料　师德制度、年度评议与考核记录</em></span></label><label class="row"><input type="checkbox" data-name="数量结构"><b>数量结构</b><span>按在校生与教师实际情况核算师生比，梳理能独立组织工学一体化教学的教师。<em>可备材料　师生比统计、一体化教师名册与任教资料</em></span></label><label class="row"><input type="checkbox" data-name="能力发展"><b>能力发展</b><span>安排教师企业实践和数字技术培训，跟踪实践经验怎样转化为课堂任务，核实骨干师资情况。<em>可备材料　实践计划与总结、培训记录、骨干教师材料、修订教案</em></span></label></details><details class="group" id="check-5" ><summary><strong>学生发展</strong><span>用实习和就业反馈改进课程</span><small>0 / 4</small></summary><label class="row"><input type="checkbox" data-name="岗位实习"><b>岗位实习</b><span>核查三方协议、实习安全管理和教师巡访，记录学生与企业反馈及处理结果。<em>可备材料　协议统计、巡访台账、实习平台记录</em></span></label><label class="row"><input type="checkbox" data-name="技能水平"><b>技能水平</b><span>用独立操作记录了解能力变化，另行核实技能评价申报、通过情况及竞赛成绩。<em>可备材料　任务评价表、申报与通过台账、获奖证明</em></span></label><label class="row"><input type="checkbox" data-name="就业质量"><b>就业质量</b><span>分别核实毕业去向和专业对口情况，跟踪岗位稳定性与职业发展，形成年度分析。<em>可备材料　毕业去向台账、对口就业统计、就业质量报告</em></span></label><label class="row"><input type="checkbox" data-name="满意度"><b>满意度</b><span>分别听取在校生和用人单位的意见，找出需要调整的设备、教学环节和评价标准。<em>可备材料　学生评教、企业回访与改进记录</em></span></label></details><details class="group" id="check-6" ><summary><strong>社会服务</strong><span>把成熟课程用于行业服务</span><small>0 / 3</small></summary><label class="row"><input type="checkbox" data-name="非学历培训"><b>非学历培训</b><span>将适用的专业课转化为企业培训，按自然年核对实际培训人次及考核情况。<em>可备材料　培训大纲、课程转换说明、考勤与考核汇总</em></span></label><label class="row"><input type="checkbox" data-name="技术服务"><b>技术服务</b><span>核实面向社会的评价服务和企业技术项目，区分在校教学、社会评价及已取得的专利成果。<em>可备材料　服务台账、项目验收记录、专利证书</em></span></label><label class="row"><input type="checkbox" data-name="对外交流"><b>对外交流</b><span>区分普通参访与合作培养项目，核验国际或港澳技能竞赛交流的参与记录。<em>可备材料　合作协议、培养过程材料、竞赛通知与参赛证明</em></span></label></details></div>
+<p class="note" id="remember">勾选进度仅保存在当前浏览器，不上传学校资料。</p>
+<div class="risk"><strong>常规指标之外，还要核对什么？</strong><p><b>加分项</b>　结对帮扶、示范推广和标志性成果应核对认定文件和实际贡献，避免对同一事项重复统计。</p><p><b>扣分项</b>　持续排查安全、师德师风与学术诚信风险，跟踪毕业去向落实率和退学率的跨年变化，保留整改与复查记录。</p><p>具体评审要求以当次通知为准。</p></div>
+</div></section>
+<section id="connect"><div class="wrap section"><div class="eyebrow">参与共建</div>
+<h2>从一个班级、一次试教开始</h2>
+<p>建议在首次交流前整理好专业方向、学生基础、可用工位和预期课时。希望参与教材试教、联合教研或技术审读的院校，可通过教材项目申请页提交意向。</p>
+<div class="actions"><a class="btn" href="https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site/apply" target="_blank" rel="noopener noreferrer">院校合作申请</a><a class="btn outline" href="https://xiewei7492-lab.github.io/embodied-intelligence-book/">了解配套教材</a></div><p class="note">申请页需使用 ChatGPT 登录。请勿填写学生个人信息或上传内部资料。</p></div></section>
+</main><footer><div class="wrap"><span>具身智能教学体系建设　·　职业教育专业共建方案</span><a href="#top">返回顶部</a></div></footer>
+<script>
+const one=s=>document.querySelector(s), list=s=>Array.from(document.querySelectorAll(s))
+const menu=one('.menu'),nav=one('nav')
+function showNav(open){
+ nav.classList.toggle('show',open)
+ menu.setAttribute('aria-expanded',String(open))
+ menu.setAttribute('aria-label',open?'关闭导航':'展开导航')
+}
+menu.onclick=()=>showNav(!nav.classList.contains('show'))
+document.addEventListener('click',e=>{if(!menu.contains(e.target))showNav(false)})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){showNav(false)}})
+function selectJob(i){
+ list('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===i)))
+ list('.job').forEach(el=>{el.hidden=el.id!=='job'+i})
+}
+list('[data-tab],[data-pick]').forEach(btn=>btn.addEventListener('click',()=>selectJob(btn.dataset.tab??btn.dataset.pick)))
+const groups=list('.group'),checks=list('.row input'),key='ei-education-checklist-v1'
+function syncState(){
+ one('#all').textContent=groups.every(g=>g.open)?'全部收起':'全部展开'
+}
+function update(){
+ const total=checks.filter(c=>c.checked).length
+ one('progress').value=total
+ one('#count').textContent='已核对 '+total+' / '+checks.length+' 项'
+ groups.forEach(g=>{g.querySelector('small').textContent=g.querySelectorAll('input:checked').length+' / '+g.querySelectorAll('input').length})
+}
+function localWarning(){one('#remember').textContent='浏览器未能保存进度，请在离开前导出清单。'}
+try{
+ const state=JSON.parse(localStorage.getItem(key)||'[]')
+ checks.forEach(c=>{c.checked=state.includes(c.dataset.name)})
+}catch{localWarning()}
+one('#checks').onchange=()=>{
+ update()
+ try{localStorage.setItem(key,JSON.stringify(checks.filter(c=>c.checked).map(c=>c.dataset.name)))}catch{localWarning()}
+}
+one('#all').onclick=()=>{
+ const open=!groups.every(g=>g.open)
+ groups.forEach(g=>{g.open=open})
+ syncState()
+}
+groups.forEach(g=>g.addEventListener('toggle',syncState))
+function reveal(id){
+ const g=groups.find(el=>'#'+el.id===id)
+ if(g)g.open=true
+}
+list('a.ref,a.joblink').forEach(a=>a.onclick=()=>{
+ list('.located').forEach(label=>label.classList.remove('located'))
+ reveal(a.hash)
+ const input=checks.find(c=>c.dataset.name===a.dataset.go)
+ if(input)input.closest('.row').classList.add('located')
+})
+window.addEventListener('hashchange',()=>reveal(location.hash))
+reveal(location.hash)
+update()
+one('#export').onclick=()=>{
+ const lines=['具身智能教学体系建设 · 院校自查清单',new Date().toLocaleDateString('zh-CN')+'　'+one('#count').textContent,'勾选仅表示已核对材料，不代表评审得分。']
+ groups.forEach(g=>{
+  lines.push('',g.querySelector('strong').textContent+'　'+g.querySelector('small').textContent)
+  g.querySelectorAll('label').forEach(row=>{
+   const c=row.querySelector('input')
+   lines.push((c.checked?'[已核对] ':'[待核对] ')+c.dataset.name,'  '+row.querySelector('span').firstChild.nodeValue,'  '+row.querySelector('em').textContent,'  负责人 __________    复核日期 __________    待办 ______________________')
+  })
+ })
+ lines.push('',...list('.risk p').map(el=>el.textContent),'参考《广东省技工院校高水平专业建设评分表》。')
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/plain;charset=utf-8'}))
+ a.download='具身智能教学体系-院校建设自查清单.txt'
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+
+function measure(k,d,n){
+ if(!Number.isInteger(d)||!Number.isInteger(n)||d<=0||n<0||d>99999||n>99999)return ['请填写有效整数，第一项须大于零。',true]
+ if(k>0&&n>d)return [k===1?'完好台数不能超过实有台数。':'一体化学时不能超过专业课总学时。',true]
+ const diff=Math.ceil(d*[10,9,8][k]/10)-n
+ const ratio=k===0?n/d:n*100/d
+ const target=[1,90,80][k]
+ const digits=k===0?2:1
+ const rounded=ratio.toFixed(digits)
+ const value=(diff>0&&Number(rounded)>=target?'低于 '+target:rounded)+(k===0?' 个/生':'%')
+ return [value+' · '+(diff>0?'还差 '+diff+[' 个工位',' 台',' 学时'][k]:'达到参考目标'),diff>0]
+}
+function calculate(){
+ list('.pair').forEach((el,k)=>{
+  const [d,n]=Array.from(el.querySelectorAll('input'),input=>input.valueAsNumber)
+  const [result,flag]=measure(k,d,n),out=el.querySelector('output')
+  out.textContent=result;out.classList.toggle('warn',flag)
+ })
+}
+one('.calc').oninput=calculate
+one('#example').onclick=()=>{list('.inputs input').forEach(el=>el.value=el.defaultValue);calculate()}
+calculate()
+</script></body></html>

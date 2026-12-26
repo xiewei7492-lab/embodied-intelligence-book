@@ -4,13 +4,17 @@
 
 培养从事具身智能机器的装配调试、数据采集与训练、感知系统调试、运行维护、现场部署与技术服务等工作的高技能人才。
 
-**[浏览教材宣传网站](https://xiewei7492-lab.github.io/embodied-intelligence-book/)　｜　[院校合作申请](https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site/apply)**
+**[浏览教材宣传网站](https://xiewei7492-lab.github.io/embodied-intelligence-book/)　｜　[教学体系建设](https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/)　｜　[院校合作申请](https://embodied-intelligence-vocational-intro.workspace-597572.chatgpt.site/apply)**
 
 [![《具身智能技术概论》宣传书影与教材介绍](overview.jpg)](intro.mp4)
 
 **[观看或下载 70 秒教材介绍片](intro.mp4)**　·　中文合成旁白与字幕　·　MP4，约 2.9 MB
 
 初学者能把一次操作做完，能不能说出为什么这样做？如果结果和预期不同，能不能根据记录找出问题？《具身智能技术概论》把读图、口述、操作和复查放进同一项学习任务，让教师能观察学生理解和动手的过程。
+
+## 院校怎样开展专业共建
+
+[教学体系建设专题](https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/)将岗位能力对应到课堂任务、学生成果和教学观察。教研组可以[测算实训条件](https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/#lab)，按七个维度[核对并导出 24 项建设清单](https://xiewei7492-lab.github.io/embodied-intelligence-book/teaching-system/#review)。进度仅代表材料核对情况。
 
 ## 课程怎样安排
 
@@ -37,4 +41,4 @@
 
 ---
 
-本介绍依据第十七轮改进资料整理。书影为宣传设计示意。仓库仅提供介绍页与宣传视频，未收录教材正文、具体案例、练习题、答案或师生资源包。
+本介绍依据第十七轮改进资料整理。书影为宣传设计示意。仓库提供教材介绍、宣传视频与教学体系专题，未收录教材正文、具体案例、练习题、答案或师生资源包。
